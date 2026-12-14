@@ -1,0 +1,4 @@
+[project]
+name = "jufis"
+version = "0.1.0"
+description = "jufis: compact csv utility for header norm (python)"
